@@ -1,6 +1,9 @@
-# Hackintosh EFI - [Tulis Nama/Tipe Laptop atau Motherboard Disini]
+# Hackintosh EFI
 
-Repository ini berisi konfigurasi OpenCore EFI untuk **[Tulis Nama Laptop/Motherboard]** yang menjalankan macOS **[Tulis Versi, misal: Sonoma / Sequoia]**.
+
+
+Repository ini merupakan dokumentasi Hackintosh penulis yang telah mencoba berulang kali
+Berisi konfigurasi OpenCore EFI untuk **[Thinkpad L390 Yoga]** yang menjalankan macOS **[MacOs 15 Sequoia]**.
 
 > **⚠️ DISCLAIMER:**
 > Gunakan EFI ini dengan risiko Anda sendiri (DO NOT USE WITHOUT BACKUP). Penulis tidak bertanggung jawab atas kerusakan data atau hardware yang mungkin terjadi. Selalu siapkan installer USB cadangan.
@@ -25,14 +28,15 @@ Repository ini berisi konfigurasi OpenCore EFI untuk **[Tulis Nama Laptop/Mother
 * [x] Battery Indicator
 * [x] Touchpad/Trackpad gestures tapi kadang error, hoki"an lah
 * [x] Sleep/Wake masih suka error, pokoknya jangan biarin ditinggal lama
-* [ ] [Tulis yang error/tidak jalan disini, misal: Fingerprint Reader]
+* [ ] untuk icloud dan fitur" khusus lainnya gabisa dipake kecuali mau ganti modul wifinya
 
 ---
 
 ## 🛠️ Cara Menggunakan EFI Ini (Tutorial Setup config.plist)
 
-EFI ini **belum memiliki Serial Number (SMBIOS)** yang valid untuk alasan privasi dan keamanan. Anda **WAJIB** membuat SMBIOS sendiri agar iServices (iCloud, iMessage, FaceTime) berfungsi.
+Catatan: untuk macOs Sequoia penulis tidak berhasil terhubung ke menggunakan Airportlwn.kexts jadi, disarankan untuk mengganti/menonaktifkan kexts tersebut ke itlwn.kexts dan menginstall helioport setelah berhasil booting ke Mac nya.  
 
+EFI ini **belum memiliki Serial Number (SMBIOS)** yang valid untuk alasan privasi dan keamanan. Anda **WAJIB** membuat SMBIOS sendiri agar iServices (iCloud, iMessage, FaceTime) berfungsi.
 Ikuti langkah berikut sebelum melakukan booting
 
 
