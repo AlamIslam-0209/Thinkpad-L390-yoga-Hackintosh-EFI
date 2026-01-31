@@ -18,7 +18,7 @@ Berisi konfigurasi OpenCore EFI untuk **[Thinkpad L390 Yoga]** yang menjalankan 
 | **Storage** | [NVMe SSD Toshiba] |
 | **Audio** | [ALC256] |
 | **Wi-Fi/BT** | [Intel Wireless AC-9560] |
-| **Bootloader** | OpenCore [Versi, misal: 1.0.6] |
+| **Bootloader** | OpenCore [1.0.6] |
 
 ## ✅ Status (Working/Not Working)
 * [x] Graphics Acceleration (QE/CI)
@@ -34,7 +34,7 @@ Berisi konfigurasi OpenCore EFI untuk **[Thinkpad L390 Yoga]** yang menjalankan 
 
 ## 🛠️ Cara Menggunakan EFI Ini (Tutorial Setup config.plist)
 
-Catatan: untuk macOs Sequoia penulis tidak berhasil terhubung ke menggunakan Airportlwn.kexts jadi, disarankan untuk mengganti/menonaktifkan kexts tersebut ke itlwn.kexts dan menginstall helioport setelah berhasil booting ke Mac nya.  
+Catatan: untuk macOs Sequoia keatas penulis tidak berhasil terhubung ke menggunakan Airportlwn.kexts jadi, disarankan untuk mengganti/menonaktifkan kexts tersebut ke itlwn.kexts dan menginstall helioport setelah berhasil booting ke Mac nya.  
 
 EFI ini **belum memiliki Serial Number (SMBIOS)** yang valid untuk alasan privasi dan keamanan. Anda **WAJIB** membuat SMBIOS sendiri agar iServices (iCloud, iMessage, FaceTime) berfungsi.
 Ikuti langkah berikut sebelum melakukan booting
